@@ -1,0 +1,40 @@
+I'll do some deep research to help design this AI agent system for synthesizer control. This is a fascinating project that requires understanding both the technical aspects of MIDI/SysEx communication and the architectural patterns for LLM-driven systems.
+Let me clarify a few key aspects before diving into the research:
+
+Primary communication method: Are you primarily focused on MIDI/SysEx over USB, or do you also need to support other protocols like OSC, CV/Gate, or proprietary USB protocols?
+Deployment preference: Would you prefer this as an MCP server that integrates with Claude Desktop/API, or as a standalone system with shell scripts, or both approaches in parallel?
+LLM orchestration: For the multi-tier LLM approach, do you want the system to automatically choose which LLM tier to use based on task complexity, or should the user/system explicitly specify which tier handles each operation?
+
+Research Plan
+============
+
+This is a complex technical research task that involves several distinct areas:
+
+Architecture Research - Multi-tier LLM patterns, MCP implementation, MIDI/SysEx communication, documentation systems
+Synthesizer Technical Research - MIDI/SysEx details for specific synths, common patterns, existing libraries
+System Design Requirements - Organization, adapter patterns, extensibility, prompt layering
+Implementation Patterns - TypeScript MCP, Python MIDI, shell scripts, documentation
+
+This appears to be a depth-first query that would benefit from multiple perspectives and methodological approaches. The user wants a comprehensive master document that Claude Code can use to implement the system, so it needs to be thorough and well-organized.
+I should break this down into several subagents to research different aspects:
+
+LLM Architecture & MCP Patterns: Research multi-tier LLM architectures, MCP implementation patterns in TypeScript, hierarchical documentation systems
+MIDI/SysEx Technical Research: Research MIDI/SysEx implementation details for the specific synthesizers mentioned, common patterns across families, existing libraries
+System Architecture & Design Patterns: Research extensible system architectures, adapter patterns for multiple LLMs, folder organization patterns
+Implementation Technologies: Research TypeScript MCP servers, Python MIDI libraries, integration patterns
+
+This is definitely a depth-first query as it requires going deep into multiple technical domains that all contribute to the same central goal of designing an AI agent system for synthesizer control. I should deploy 4 subagents to cover these different technical areas thoroughly.
+Let me plan this out:
+Query Type: Depth-first - requires multiple technical perspectives on designing a comprehensive AI agent system for synthesizer control
+Research Plan:
+
+LLM Architecture Subagent: Research multi-tier LLM architectures, MCP protocol implementation patterns, hierarchical prompt systems
+MIDI/SysEx Technical Subagent: Research MIDI/SysEx specifications for the specific synthesizers, common patterns, existing libraries
+System Design Subagent: Explore modular architectural approaches that enable seamless integration of different technologies and communication protocols
+Implementation Technologies Subagent: Investigate cross-platform communication strategies and robust integration mechanisms for synthesizer control systems
+
+I'll focus on creating a flexible, extensible framework that can adapt to various synthesizer interfaces and communication requirements while maintaining a clean, modular design approach.
+
+
+
+
